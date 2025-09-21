@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=V, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cv-container">
+    <h2>My CV</h2>
+
+
+    <div class="section image-container">
+      <img id="profile-img" src="img/a93892d0-d394-45ac-85ee-77525adad965.jpeg" alt="Profile Picture">
+      <br>
+      <button onclick="showImage()">Show Image</button>
+    </div>
+    
+  <div class="section">
+      <h3>Details</h3>
+      <p><strong>Position:</strong> Student / Web Developer</p>
+      <p><strong>Skills:</strong> Html,CSS And JavaScript</p>
+      <button onclick="toggleExtra('extra-exp')">Show More</button>
+      <div id="extra-exp">
+        <p><strong>About Me:</strong> I'm an A-Level student specializing in Computer Science  with a strong passion for web development and design. Alongside my studies, I build and design modern, responsive websites as a side hustle. I enjoy turning ideas into clean, user-friendly digital experiences, and Im always learning and experimenting with new technologies to improve my skills.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Education</h3>
+       <p><strong>Certifications:</strong> Web Development Bootcamp</p>
+      <p><strong>Degree</strong> OLevel / ALevel In Progress</p>
+      <button onclick="toggleExtra('extra-edu')">Show More</button>
+      <div id="extra-edu">
+        <p><strong>Info:</strong> Currently Doing Alevel From Cedar College In Sciences</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Contact Info</h3>
+      <form id="cvForm">
+        <input type="text" id="name" placeholder="Enter your Name">
+        <input type="email" id="email" placeholder="Enter your Email">
+        <input type="text" id="phone" placeholder="Enter your Contact Number">
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
